@@ -7,7 +7,7 @@
 
 ## Add a field to our form
 
-Update the form in `home.ejs`:
+Update the form in `contact.ejs`:
 
 ```html
 <form action="/form-submits-here" method="POST">

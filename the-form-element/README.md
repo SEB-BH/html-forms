@@ -7,7 +7,7 @@
 
 ## The form element
 
-Add the following under the heading in `views/home.ejs`:
+Add the following under the heading in `views/contact.ejs`:
 
 ```html
 <form action="https://www.google.com" method="GET">
@@ -48,7 +48,6 @@ Restart and try again. Now change the form's method to `POST`. What happens?
 
 ![The same action can match a GET route or a POST route depending on the form method.](./assets/action-method.png)
 
-*AI-generated diagram.*
 
 | Method | Common use | Where form data goes |
 | ------ | ---------- | -------------------- |

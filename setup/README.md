@@ -15,14 +15,24 @@ Navigate to your lectures directory in Git Bash or your terminal.
 cd ~/code/ga/lectures
 mkdir html-forms
 cd html-forms
+```
+
+Initialize a node project and install necessary packages:
+
+```bash
 npm init -y
 npm install express ejs
+```
+
+Create necessary directories and files:
+
+```bash
 mkdir -p views/partials
-touch server.js views/home.ejs views/about.ejs views/partials/navbar.ejs
+touch server.js views/contact.ejs views/home.ejs views/partials/navbar.ejs
 code .
 ```
 
-Add the following to `server.js`:
+Add the following starter code to `server.js`:
 
 ```javascript
 const express = require('express')
@@ -32,8 +42,8 @@ app.get('/', (req, res) => {
   res.render('home.ejs')
 })
 
-app.get('/about', (req, res) => {
-  res.render('about.ejs')
+app.get('/contact', (req, res) => {
+  res.render('contact.ejs')
 })
 
 app.listen(3000, () => {
@@ -49,12 +59,12 @@ In `views/partials/navbar.ejs`:
 
 ```html
 <nav>
-  <a href="/">Contact</a>
-  <a href="/about">About</a>
+  <a href="/">Home</a>
+  <a href="/about">Contact Us</a>
 </nav>
 ```
 
-In `views/home.ejs`:
+In `views/contact.ejs`:
 
 ```html
 <!DOCTYPE html>
@@ -71,7 +81,7 @@ In `views/home.ejs`:
 </html>
 ```
 
-🎓 **You Do:** Set up `about.ejs` with HTML boilerplate, the same navbar partial and an About Us heading. Link the stylesheet there too.
+🎓 **You Do:** Set up `home.ejs` with HTML boilerplate, the same navbar partial and a Home heading.
 
 ## Test the application
 
