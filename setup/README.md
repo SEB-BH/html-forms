@@ -86,9 +86,7 @@ In `views/contact.ejs`:
 ## Test the application
 
 ```bash
-node server.js
+nodemon server.js
 ```
 
 Visit [http://localhost:3000](http://localhost:3000). Check that both navbar links work.
-
-> 💡 When you change `server.js`, stop the server with `Ctrl+C` and run `node server.js` again. Changes to EJS or CSS usually only need a browser refresh. Add all new routes above `app.listen()`.
