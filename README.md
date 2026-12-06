@@ -9,16 +9,16 @@ Build HTML forms that send information to an Express server. We will use EJS to 
 
 ## Content
 
-| Lesson | Skills | Estimated Time |
-| ------ | ------ | ------ |
-| [Setup](./setup/README.md) | Set up an Express app and reuse a navbar partial. | 7 min |
-| [Concepts](./concepts/README.md) | Explain how forms send HTTP requests. | 3 min |
-| [Form Actions and Methods](./the-form-element/README.md) | Match form actions and methods to Express routes. | 8 min |
-| [Receiving Form Data](./receiving-form-data/README.md) | Use middleware, name attributes and req.body. | 10 min |
-| [Form Fields and Buttons](./form-fields-and-buttons/README.md) | Choose controls and inspect submitted data. | 8 min |
-| [Form Validation](./form-validation-techniques/README.md) | Compare client-side and server-side validation. | 8 min |
-| [Practice](./practice/README.md) | Build and test three forms independently. | 40 min |
-| **Total content** | | **88 min** |
+| Lesson | Skills |
+| ------ | ------ |
+| [Setup](./setup/README.md) | Set up an Express app and reuse a navbar partial. |
+| [Concepts](./concepts/README.md) | Explain how forms send HTTP requests. |
+| [Form Actions and Methods](./the-form-element/README.md) | Match form actions and methods to Express routes. |
+| [Receiving Form Data](./receiving-form-data/README.md) | Use middleware, name attributes and req.body. | 
+| [Form Fields and Buttons](./form-fields-and-buttons/README.md) | Choose controls and inspect submitted data. |
+| [Form Validation](./form-validation-techniques/README.md) | Compare client-side and server-side validation. |
+| [Practice](./practice/README.md) | Build and test three forms independently. | 
+| **Total content** | |
 
 ## References
 
