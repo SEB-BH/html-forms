@@ -13,10 +13,7 @@ We have already made GET requests by typing a URL into the browser and clicking 
 
 ![The browser submits a form to an Express server, which returns a response.](./assets/form-request.png)
 
-*AI-generated diagram.*
 
 In this lesson, the server will send HTML to the browser. The browser will display the form and send the data back to the server when we submit it.
 
 > 💡 We do not need to write browser JavaScript to submit an HTML form.
-
-🎓 **Think:** Which part of a contact form is running in the browser? Which part receives the submitted message?

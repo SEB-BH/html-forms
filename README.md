@@ -17,7 +17,6 @@ Build HTML forms that send information to an Express server. We will use EJS to 
 | [Receiving Form Data](./receiving-form-data/README.md) | Use middleware, name attributes and req.body. | 10 min |
 | [Form Fields and Buttons](./form-fields-and-buttons/README.md) | Choose controls and inspect submitted data. | 8 min |
 | [Form Validation](./form-validation-techniques/README.md) | Compare client-side and server-side validation. | 8 min |
-| [CSS Selectors for Form Feedback](./css-selectors-for-form-feedback/README.md) | Use CSS pseudo-classes to style form states. | 4 min |
 | [Practice](./practice/README.md) | Build and test three forms independently. | 40 min |
 | **Total content** | | **88 min** |
 
@@ -25,27 +24,7 @@ Build HTML forms that send information to an Express server. We will use EJS to 
 
 📖 [Reference Materials](./references/README.md)
 
-## Internal
-
-### Prerequisites
-
-- Intro to HTML
-- Intro to Express
-- EJS (including partials)
-
-### Course landing pages
-
-- [SEB - Software Engineering Bootcamp](./canvas-landing-pages/seb.md)
-- [Fallback](./canvas-landing-pages/fallback.md)
-
-### Resources
-
-✏️ [Instructor Guide](./internal-resources/instructor-guide.md)
-
-🎥 [Video Hub](./internal-resources/video-hub.md)
-
-🏗️ [Release Notes](./internal-resources/release-notes.md)
-
----
 
 **Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
+
+<!-- | [CSS Selectors for Form Feedback](./css-selectors-for-form-feedback/README.md) | Use CSS pseudo-classes to style form states. | 4 min | -->

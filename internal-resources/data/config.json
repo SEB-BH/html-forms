@@ -80,16 +80,6 @@
           "estimatedDeliveryTimeInMinutes": 8
         },
         {
-          "friendlyName": "CSS Selectors for Form Feedback",
-          "dirName": "css-selectors-for-form-feedback",
-          "type": "Content",
-          "skill": "Use CSS pseudo-classes to style form states.",
-          "learningObjective": "Use CSS pseudo-classes to style form states.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 4
-        },
-        {
           "friendlyName": "Practice",
           "dirName": "practice",
           "type": "Content",
@@ -187,16 +177,6 @@
           "videoUrl": "",
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 8
-        },
-        {
-          "friendlyName": "CSS Selectors for Form Feedback",
-          "dirName": "css-selectors-for-form-feedback",
-          "type": "Content",
-          "skill": "Use CSS pseudo-classes to style form states.",
-          "learningObjective": "Use CSS pseudo-classes to style form states.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 4
         },
         {
           "friendlyName": "Practice",

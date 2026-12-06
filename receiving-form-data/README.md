@@ -11,13 +11,13 @@ Update the form in `home.ejs`:
 
 ```html
 <form action="/form-submits-here" method="POST">
-  <label for="name">Name:</label>
-  <input type="text" name="name" id="name">
+  Name:
+  <input type="text" name="firstName" id="firstName">
   <button type="submit">Submit</button>
 </form>
 ```
 
-Replace your POST route with:
+Modify your POST route with:
 
 ```javascript
 app.post('/form-submits-here', (req, res) => {
@@ -45,17 +45,13 @@ This is **middleware**: code that can run before a route handler. For now, think
 Restart the server and submit the form again. You should see an object like this in your terminal:
 
 ```javascript
-{ name: 'Fatima Ali' }
+{ firstName: 'Fatima' }
 ```
-
-![A form sends URL-encoded data and Express parses it into req.body.](./assets/form-to-body.png)
-
-*AI-generated diagram.*
 
 `req.body` is where Express makes the parsed request body available. We can access its properties just like any other JavaScript object:
 
 ```javascript
-console.log(req.body.name)
+console.log(req.body.firstName)
 ```
 
 We can also send it back to the browser. Replace `res.send('Form submitted')` with:
@@ -71,10 +67,10 @@ Express converts the object to JSON in the response. **JSON is a text format, no
 Add the following fields inside your form, before the button:
 
 ```html
-<label for="email">Email:</label>
+Email:
 <input type="email" id="email" placeholder="name@example.com">
 
-<label for="message">Message:</label>
+Message:
 <textarea id="message" name="message"></textarea>
 ```
 

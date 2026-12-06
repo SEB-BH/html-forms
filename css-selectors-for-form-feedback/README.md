@@ -7,6 +7,25 @@
 
 CSS can style form controls based on their current state. We do not need JavaScript for this.
 
+Add the following to `server.js`:
+
+```js
+const express = require('express')
+const app = express()
+
+// new code here
+app.use(express.static('public'))
+```
+
+`app.use(express.static('public'))` tells Express to make the files inside our `public` folder available to the browser. This is where we typically store **static files**, such as CSS, images and client-side JavaScript. 
+
+Without this line, Express would not automatically serve these files when the browser requests them. 
+
+Create a folder called `public` and create `style.css` inside of it.
+
+Now that we have a file called `public/style.css`, we can access it in our HTML or EJS like normal using `<link rel="stylesheet" href="/style.css">`. Notice that we don't need to include `public` in the path.
+
+
 Add the following to `public/style.css`:
 
 ```css

@@ -17,8 +17,8 @@ mkdir html-forms
 cd html-forms
 npm init -y
 npm install express ejs
-mkdir -p views/partials public
-touch server.js views/home.ejs views/about.ejs views/partials/navbar.ejs public/style.css
+mkdir -p views/partials
+touch server.js views/home.ejs views/about.ejs views/partials/navbar.ejs
 code .
 ```
 
@@ -27,8 +27,6 @@ Add the following to `server.js`:
 ```javascript
 const express = require('express')
 const app = express()
-
-app.use(express.static('public'))
 
 app.get('/', (req, res) => {
   res.render('home.ejs')
@@ -65,7 +63,6 @@ In `views/home.ejs`:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact</title>
-  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <%- include('partials/navbar.ejs') %>

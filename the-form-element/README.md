@@ -11,7 +11,7 @@ Add the following under the heading in `views/home.ejs`:
 
 ```html
 <form action="https://www.google.com" method="GET">
-  <button type="submit">Visit Google</button>
+  <button type="submit">Submit</button>
 </form>
 ```
 

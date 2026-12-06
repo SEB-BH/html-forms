@@ -26,8 +26,8 @@ Use the following examples as a reference when building forms. You do not need t
 Add a dropdown to your contact form:
 
 ```html
-<label for="reason">I'm contacting about:</label>
-<select name="reason" id="reason">
+I'm contacting about:
+<select name="reason">
   <option value="job">A job opportunity</option>
   <option value="partnership">A partnership</option>
   <option value="support">Technical support</option>
@@ -41,24 +41,15 @@ The user sees `Technical support`, but the server receives `support` if that opt
 A checkbox lets the user turn an option on or off.
 
 ```html
-<label>
-  <input type="checkbox" name="subscribe">
-  Subscribe to updates
-</label>
+  <input type="checkbox" name="subscribe"> Subscribe to updates
 ```
 
 Radio buttons with the same `name` let the user choose one option from a group:
 
 ```html
 <p>Preferred contact method:</p>
-<label>
-  <input type="radio" name="contactMethod" value="email">
-  Email
-</label>
-<label>
-  <input type="radio" name="contactMethod" value="phone">
-  Phone
-</label>
+<input type="radio" name="contactMethod" value="email"> Email
+<input type="radio" name="contactMethod" value="phone"> Phone
 ```
 
 ## Buttons
