@@ -58,4 +58,4 @@ If you leave out `method`, the browser uses GET. If you leave out `action`, the 
 
 > 💡 HTML forms send GET or POST requests to a server. We will learn how to handle updates and deletes in the Fruits lesson.
 
-🎓 **Predict:** Which route runs if you type `http://localhost:3000/form-submits-here` into your browser? What if you submit our POST form?
+**Predict:** Which route runs if you type `http://localhost:3000/form-submits-here` into your browser? What if you submit our POST form?
