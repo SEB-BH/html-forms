@@ -60,7 +60,7 @@ In `views/partials/navbar.ejs`:
 ```html
 <nav>
   <a href="/">Home</a>
-  <a href="/about">Contact Us</a>
+  <a href="/contact">Contact Us</a>
 </nav>
 ```
 
