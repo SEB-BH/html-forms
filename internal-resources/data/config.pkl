@@ -1,0 +1,49 @@
+amends "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl"
+
+import "microlessons.pkl" as mls
+
+// See template.pkl for full configuration options available here.
+
+// After modifying this file, use this command while in the root directory
+// for this project to create the final configuration file (config.json):
+// pkl eval -f json ./internal-resources/data/config.pkl -o %{moduleDir}/%{moduleName}.%{outputFormat}
+
+repo {
+  // This name is shown in the header nav to navigate users home
+  friendlyName = "HTML Forms"
+  // This must match the repo name as it appears on GitHub exactly
+  name = "html-forms"
+  type = "Lesson"
+  about = "Build HTML forms and receive submitted data in Express."
+}
+
+courses {
+  new {
+    name = "fallback"
+    isHeaderMicrolessonVideoLinkShown = false
+    microlessons {
+      mls.setup
+      mls.concepts
+      mls.theFormElement
+      mls.receivingFormData
+      mls.formFieldsAndButtons
+      mls.formValidationTechniques
+      mls.cssSelectorsForFormFeedback
+      mls.practice
+    }
+  }
+  new {
+    name = "seb"
+    isHeaderMicrolessonVideoLinkShown = false
+    microlessons {
+      mls.setup
+      mls.concepts
+      mls.theFormElement
+      mls.receivingFormData
+      mls.formFieldsAndButtons
+      mls.formValidationTechniques
+      mls.cssSelectorsForFormFeedback
+      mls.practice
+    }
+  }
+}

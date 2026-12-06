@@ -1,0 +1,235 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "HTML Forms",
+    "name": "html-forms",
+    "type": "Lesson",
+    "about": "Build HTML forms and receive submitted data in Express.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Set up an Express app and reuse a navbar partial.",
+          "learningObjective": "Set up an Express app and reuse a navbar partial.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 7
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Explain how forms send HTTP requests.",
+          "learningObjective": "Explain how forms send HTTP requests.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 3
+        },
+        {
+          "friendlyName": "Form Actions and Methods",
+          "dirName": "the-form-element",
+          "type": "Content",
+          "skill": "Match form actions and methods to Express routes.",
+          "learningObjective": "Match form actions and methods to Express routes.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "Receiving Form Data",
+          "dirName": "receiving-form-data",
+          "type": "Content",
+          "skill": "Use middleware, name attributes and req.body.",
+          "learningObjective": "Use middleware, name attributes and req.body.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Form Fields and Buttons",
+          "dirName": "form-fields-and-buttons",
+          "type": "Content",
+          "skill": "Choose controls and inspect submitted data.",
+          "learningObjective": "Choose controls and inspect submitted data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "Form Validation",
+          "dirName": "form-validation-techniques",
+          "type": "Content",
+          "skill": "Compare client-side and server-side validation.",
+          "learningObjective": "Compare client-side and server-side validation.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "CSS Selectors for Form Feedback",
+          "dirName": "css-selectors-for-form-feedback",
+          "type": "Content",
+          "skill": "Use CSS pseudo-classes to style form states.",
+          "learningObjective": "Use CSS pseudo-classes to style form states.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 4
+        },
+        {
+          "friendlyName": "Practice",
+          "dirName": "practice",
+          "type": "Content",
+          "skill": "Build and test three forms independently.",
+          "learningObjective": "Build and test three forms independently.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 40
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Set up an Express app and reuse a navbar partial.",
+          "learningObjective": "Set up an Express app and reuse a navbar partial.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 7
+        },
+        {
+          "friendlyName": "Concepts",
+          "dirName": "concepts",
+          "type": "Content",
+          "skill": "Explain how forms send HTTP requests.",
+          "learningObjective": "Explain how forms send HTTP requests.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 3
+        },
+        {
+          "friendlyName": "Form Actions and Methods",
+          "dirName": "the-form-element",
+          "type": "Content",
+          "skill": "Match form actions and methods to Express routes.",
+          "learningObjective": "Match form actions and methods to Express routes.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "Receiving Form Data",
+          "dirName": "receiving-form-data",
+          "type": "Content",
+          "skill": "Use middleware, name attributes and req.body.",
+          "learningObjective": "Use middleware, name attributes and req.body.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Form Fields and Buttons",
+          "dirName": "form-fields-and-buttons",
+          "type": "Content",
+          "skill": "Choose controls and inspect submitted data.",
+          "learningObjective": "Choose controls and inspect submitted data.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "Form Validation",
+          "dirName": "form-validation-techniques",
+          "type": "Content",
+          "skill": "Compare client-side and server-side validation.",
+          "learningObjective": "Compare client-side and server-side validation.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 8
+        },
+        {
+          "friendlyName": "CSS Selectors for Form Feedback",
+          "dirName": "css-selectors-for-form-feedback",
+          "type": "Content",
+          "skill": "Use CSS pseudo-classes to style form states.",
+          "learningObjective": "Use CSS pseudo-classes to style form states.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 4
+        },
+        {
+          "friendlyName": "Practice",
+          "dirName": "practice",
+          "type": "Content",
+          "skill": "Build and test three forms independently.",
+          "learningObjective": "Build and test three forms independently.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 40
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": false,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}

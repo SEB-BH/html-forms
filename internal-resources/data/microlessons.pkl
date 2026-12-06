@@ -1,0 +1,81 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+setup = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  type = "Content"
+  skill = "Set up an Express app and reuse a navbar partial."
+  learningObjective = "Set up an Express app and reuse a navbar partial."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 7
+}
+
+concepts = new Template.Microlesson {
+  friendlyName = "Concepts"
+  dirName = "concepts"
+  type = "Content"
+  skill = "Explain how forms send HTTP requests."
+  learningObjective = "Explain how forms send HTTP requests."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 3
+}
+
+theFormElement = new Template.Microlesson {
+  friendlyName = "Form Actions and Methods"
+  dirName = "the-form-element"
+  type = "Content"
+  skill = "Match form actions and methods to Express routes."
+  learningObjective = "Match form actions and methods to Express routes."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 8
+}
+
+receivingFormData = new Template.Microlesson {
+  friendlyName = "Receiving Form Data"
+  dirName = "receiving-form-data"
+  type = "Content"
+  skill = "Use middleware, name attributes and req.body."
+  learningObjective = "Use middleware, name attributes and req.body."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 10
+}
+
+formFieldsAndButtons = new Template.Microlesson {
+  friendlyName = "Form Fields and Buttons"
+  dirName = "form-fields-and-buttons"
+  type = "Content"
+  skill = "Choose controls and inspect submitted data."
+  learningObjective = "Choose controls and inspect submitted data."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 8
+}
+
+formValidationTechniques = new Template.Microlesson {
+  friendlyName = "Form Validation"
+  dirName = "form-validation-techniques"
+  type = "Content"
+  skill = "Compare client-side and server-side validation."
+  learningObjective = "Compare client-side and server-side validation."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 8
+}
+
+cssSelectorsForFormFeedback = new Template.Microlesson {
+  friendlyName = "CSS Selectors for Form Feedback"
+  dirName = "css-selectors-for-form-feedback"
+  type = "Content"
+  skill = "Use CSS pseudo-classes to style form states."
+  learningObjective = "Use CSS pseudo-classes to style form states."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 4
+}
+
+practice = new Template.Microlesson {
+  friendlyName = "Practice"
+  dirName = "practice"
+  type = "Content"
+  skill = "Build and test three forms independently."
+  learningObjective = "Build and test three forms independently."
+  videoUrl = ""
+  estimatedDeliveryTimeInMinutes = 40
+}
